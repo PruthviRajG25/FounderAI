@@ -222,9 +222,7 @@ npm run build
 
 This is a hackathon project. Feel free to extend and improve!
 
-## License
 
-MIT
 
 ---
 
