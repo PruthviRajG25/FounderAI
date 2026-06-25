@@ -1,6 +1,6 @@
 # FounderAI
 
-Your AI Co-Founder for Startup Success
+Your AI Co-Founder for Startup Success(done as the part of hacakathon)
 
 ## Overview
 
